@@ -1,0 +1,12 @@
+name: Push message
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  push_message_batch:
+    runs-on: ubuntu-latest
+
+    steps:
+      - run: echo "Someone has pushed something! Check it out!"
