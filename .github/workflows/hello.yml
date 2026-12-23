@@ -1,0 +1,12 @@
+name: Hello world
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  say_hello_world_in_batch:
+    runs-on: ubuntu-latest
+
+    steps:
+      - run: echo "Hello World!"
