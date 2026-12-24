@@ -9,6 +9,12 @@ jobs:
     steps:
       - run: echo "installing dependencies"
 
+  say_hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: print("Hello!")
+        shell: python
+
   tests:
     runs-on: ubuntu-latest
     steps:
